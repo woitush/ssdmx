@@ -4,6 +4,8 @@ Mały sterownik w Pythonie do interfejsu **SoundSwitch DMX Micro** (USB `15E4:00
 
 > **Projekt nieoficjalny.** Nie jest zrobiony, zatwierdzony ani wspierany przez SoundSwitch. Nazwa mówi tylko, z jakim urządzeniem działa.
 
+Pomysł i testy moje, kod pisało AI.
+
 ```python
 import ssdmx
 

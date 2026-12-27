@@ -6,6 +6,8 @@ A small Python driver for the **SoundSwitch DMX Micro Interface** (USB `15E4:005
 
 > **Unofficial.** Not made, approved or supported by SoundSwitch. The name is used only to say which device this works with.
 
+The idea and the testing are mine; AI wrote the code.
+
 ```python
 import ssdmx
 
