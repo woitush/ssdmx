@@ -1,0 +1,15 @@
+ssdmx
+
+Required Notice: Copyright 2026 woitush (https://github.com/woitush)
+
+This software contains protocol constants (USB ids, start packets, DMX frame header and output pipe) from
+
+    QLC+ SoundSwitch Integration
+    https://github.com/jloops412/qlcplus-soundswitch-integration
+    qlcplus/plugins/soundswitch/soundswitchprotocol.h and soundswitchprotocol.cpp
+    Copyright (c) 2026 QLC+ SoundSwitch Integration contributors
+
+licensed under the Apache License, Version 2.0 (LICENSES/Apache-2.0.txt).
+Changes: rewritten from C++ to Python; only the DMX Micro Interface is covered.
+
+SoundSwitch is a trademark of its owner. This project is not affiliated with or endorsed by SoundSwitch.
